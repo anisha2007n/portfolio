@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anisha N | Biomedical Engineering & AI Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional portfolio of Anisha N, a Biomedical Engineering student at Sona College of Technology, passionate about AI, Data Science, and Healthcare Technology innovation.">
+    <meta name="keywords" content="Anisha N, Biomedical Engineering, Sona College of Technology, AI Healthcare, Data Science, Healthcare Innovator, Medical Sensors, Biofeedback, Portfolio">
+    <meta name="author" content="Anisha N">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Anisha N | Biomedical Engineering & AI Portfolio">
+    <meta property="og:description" content="Exploring the intersection of medicine, AI, and engineering to build next-generation healthcare solutions.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Anisha N | Biomedical Engineering & AI Portfolio">
+    <meta property="twitter:description" content="Exploring the intersection of medicine, AI, and engineering to build next-generation healthcare solutions.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Modern Loading Screen with Medical ECG Animation -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="ecg-graph">
+                <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 100 40" xml:space="preserve">
+                    <path class="ecg-line" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M0,20 h30 l3,-6 l4,10 l4,-28 l3,29 l3,-5 h23" />
+                </svg>
+            </div>
+            <p class="loader-text">Initializing Biotech Environment...</p>
+        </div>
+    </div>
+
+    <!-- Particle Background Canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-accent">&lt;</span>ANISHA<span class="logo-accent">.N /&gt;</span>
+        </div>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#hero" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#education" class="nav-link">Timeline</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#experience" class="nav-link">Journey</a>
+            <a href="#github" class="nav-link">Integrations</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section section-padding">
+            <div class="hero-container container grid-2">
+                <div class="hero-info animate-on-scroll slide-right">
+                    <div class="badge glow-cyan-subtle">
+                        <span class="pulse-dot"></span> Biomedical Engineering Undergraduate
+                    </div>
+                    <h1 class="hero-name">Anisha N</h1>
+                    <h2 class="hero-title">
+                        <span>I am a </span>
+                        <span class="typing-text" id="typingText"></span>
+                    </h2>
+                    <p class="hero-tagline">"Transforming Healthcare Through Technology and Innovation"</p>
+                    <p class="hero-description">
+                        Biomedical Engineering undergraduate at Sona College of Technology (CGPA: 8.25). 
+                        Passionate about combining healthcare instrumentation with AI & Data Science to solve real-world medical problems.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Contact Me <i class="fas fa-arrow-right"></i></a>
+                        <a href="#projects" class="btn btn-secondary">View Projects</a>
+                        <a href="javascript:void(0)" class="btn btn-icon outline-cyan" id="btnResume" title="View ATS Resume"><i class="fas fa-file-pdf"></i> Resume</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/anisha-n-1a579931a" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/anisha2007n" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="hero-graphic animate-on-scroll slide-left">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-glow"></div>
+                        <!-- Beautiful Biomedical SVG Illustration inside the frame -->
+                        <div class="avatar-image-placeholder">
+                            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+                                    </linearGradient>
+                                    <linearGradient id="gradAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#38bdf8;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="100" cy="100" r="90" fill="url(#grad1)" stroke="#334155" stroke-width="2"/>
+                                <!-- Grid background -->
+                                <path d="M10,100 L190,100 M100,10 L100,190" stroke="#1e293b" stroke-width="1" stroke-dasharray="5,5"/>
+                                <!-- Medical Cross/Heartbeat -->
+                                <path d="M60,100 L85,100 L95,60 L105,140 L115,85 L125,115 L135,100 L160,100" fill="none" stroke="url(#gradAccent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="ecg-pulse"/>
+                                <!-- Biotech Nodes -->
+                                <circle cx="95" cy="60" r="4" fill="#06b6d4" />
+                                <circle cx="105" cy="140" r="4" fill="#38bdf8" />
+                                <circle cx="115" cy="85" r="4" fill="#06b6d4" />
+                                <circle cx="125" cy="115" r="4" fill="#ffffff" />
+                                <!-- Surrounding rings -->
+                                <circle cx="100" cy="100" r="75" fill="none" stroke="#06b6d4" stroke-width="1" stroke-dasharray="4,8" opacity="0.4" class="spinning-ring"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats" class="stats-section section-padding no-top-padding">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card animate-on-scroll fade-in">
+                        <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="stat-value" data-target="8.25" id="statCgpa">0.00</div>
+                        <div class="stat-label">Academic CGPA</div>
+                    </div>
+                    <div class="stat-card animate-on-scroll fade-in" style="animation-delay: 0.1s;">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="stat-value" data-target="5">0</div>
+                        <div class="stat-label">Core Engineering Projects</div>
+                    </div>
+                    <div class="stat-card animate-on-scroll fade-in" style="animation-delay: 0.2s;">
+                        <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="stat-value" data-target="12">0</div>
+                        <div class="stat-label">Certifications Completed</div>
+                    </div>
+                    <div class="stat-card animate-on-scroll fade-in" style="animation-delay: 0.3s;">
+                        <div class="stat-icon"><i class="fas fa-heartbeat"></i></div>
+                        <div class="stat-value" data-target="150" id="statVisitor">0</div>
+                        <div class="stat-label">Visitor Interaction Score</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding bg-slate-subtle">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle">01 / Profile</span>
+                    <h2>About Me</h2>
+                    <div class="title-bar"></div>
+                </div>
+                
+                <div class="grid-2">
+                    <div class="about-text animate-on-scroll slide-right">
+                        <p class="lead">
+                            I am a highly motivated Biomedical Engineering student with a strong interest in healthcare innovation and emerging technologies.
+                        </p>
+                        <p>
+                            My passion lies at the very intersection of medicine, engineering, artificial intelligence, and data science. I love exploring how biomedical sensors and instrumentation can feed physiological data into machine learning systems to predict, diagnose, and manage critical illnesses.
+                        </p>
+                        <p>
+                            I actively work on academic projects, technical skill development, and healthcare-focused innovations that can improve patient care and medical systems. I believe that technology has the power to transform healthcare, and I aim to contribute to that transformation through continuous learning, research, and coding.
+                        </p>
+                        
+                        <div class="focus-points grid-2">
+                            <div class="focus-item">
+                                <i class="fas fa-microchip"></i>
+                                <div>
+                                    <h4>Biomedical Sensors</h4>
+                                    <p>Acquiring and processing bio-signals from transducers.</p>
+                                </div>
+                            </div>
+                            <div class="focus-item">
+                                <i class="fas fa-brain"></i>
+                                <div>
+                                    <h4>AI & Data Science</h4>
+                                    <p>Predictive analysis and machine learning in medicine.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cards animate-on-scroll slide-left">
+                        <div class="card glass-card dynamic-glow">
+                            <div class="card-header">
+                                <span class="dot-green"></span>
+                                <h3>Quick Highlights</h3>
+                            </div>
+                            <ul class="highlight-list">
+                                <li><strong>Current Focus:</strong> Arduino integrations & Healthcare AI</li>
+                                <li><strong>Institution:</strong> Sona College of Technology</li>
+                                <li><strong>Expected Graduation:</strong> May 2028</li>
+                                <li><strong>Core Interests:</strong> Biomedical Instrumentation, Machine Learning, Medical Signal Processing</li>
+                                <li><strong>Soft Skills:</strong> Leadership, Critical Thinking, Project Management</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education timeline Section -->
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle">02 / Academy</span>
+                    <h2>Academic Education</h2>
+                    <div class="title-bar"></div>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Sona College card -->
+                    <div class="timeline-item left animate-on-scroll slide-right">
+                        <div class="timeline-badge"><i class="fas fa-university"></i></div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-date">2024 - 2028 (Expected)</div>
+                            <h3>Bachelor of Engineering (B.E.)</h3>
+                            <h4 class="timeline-college">Sona College of Technology</h4>
+                            <p class="department">Department of Biomedical Engineering</p>
+                            <div class="academic-score">
+                                <span class="score-label">Current CGPA:</span>
+                                <span class="score-val">8.25 / 10.0</span>
+                            </div>
+                            <div class="academic-focus">
+                                <h5>Academic Focus Areas:</h5>
+                                <div class="tags-container">
+                                    <span class="tag">Biomedical Engineering</span>
+                                    <span class="tag">Artificial Intelligence</span>
+                                    <span class="tag">Data Science</span>
+                                    <span class="tag">Biomedical Instrumentation</span>
+                                    <span class="tag">Medical Sensors</span>
+                                    <span class="tag">Healthcare Technology</span>
+                                    <span class="tag">Programming</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding bg-slate-subtle">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle">03 / Capability</span>
+                    <h2>My Skillset Matrix</h2>
+                    <div class="title-bar"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    
+                    <!-- Programming Skills -->
+                    <div class="skill-category-card glass-card animate-on-scroll fade-in">
+                        <div class="category-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Programming & Tools</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>C Programming</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="75"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Data Structures</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="style: 0%;" data-val="70"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Git & GitHub</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>VS Code</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="85"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data Science Skills -->
+                    <div class="skill-category-card glass-card animate-on-scroll fade-in" style="animation-delay: 0.1s;">
+                        <div class="category-header">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Data Science & AI</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Data Analysis</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="75"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Machine Learning</span>
+                                    <span>65%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="65"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Artificial Intelligence</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="70"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Healthcare Analytics</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="70"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Statistics</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="75"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biomedical Skills -->
+                    <div class="skill-category-card glass-card animate-on-scroll fade-in" style="animation-delay: 0.2s;">
+                        <div class="category-header">
+                            <i class="fas fa-stethoscope"></i>
+                            <h3>Biomedical Engineering</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Biomedical Instrumentation</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Medical Sensors</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="85"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Biofeedback Systems</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="75"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Patient Monitoring Systems</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Signal Processing</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="70"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professional Skills -->
+                    <div class="skill-category-card glass-card animate-on-scroll fade-in" style="animation-delay: 0.3s;">
+                        <div class="category-header">
+                            <i class="fas fa-user-tie"></i>
+                            <h3>Professional Qualities</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Communication</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="85"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Leadership</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Critical Thinking</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="90"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Problem Solving</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="85"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Team Collaboration</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-track"><div class="progress-fill" style="width: 0%;" data-val="90"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle">04 / Portfolio</span>
+                    <h2>Featured Projects</h2>
+                    <div class="title-bar"></div>
+                </div>
+                
+                <!-- Project Filter Buttons -->
+                <div class="project-filters animate-on-scroll fade-in">
+                    <button class="filter-btn active" data-filter="all">All Solutions</button>
+                    <button class="filter-btn" data-filter="hardware">Hardware & Sensors</button>
+                    <button class="filter-btn" data-filter="software">Digital Health & AI</button>
+                </div>
+                
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card animate-on-scroll fade-in" data-category="hardware">
+                        <div class="project-img-wrapper">
+                            <div class="project-badge">Hardware & IoT</div>
+                            <svg class="project-svg" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#111827"/>
+                                <circle cx="200" cy="100" r="60" fill="none" stroke="#06b6d4" stroke-width="2" opacity="0.3" class="pulse-ring"/>
+                                <path d="M140,100 L180,100 L190,70 L200,130 L210,90 L220,110 L230,100 L260,100" fill="none" stroke="#06b6d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                <text x="200" y="170" fill="#9ca3af" font-size="14" font-family="sans-serif" text-anchor="middle">Smart IV Drip Monitor</text>
+                            </svg>
+                        </div>
+                        <div class="project-body">
+                            <h3>Smart IV Drip Monitoring & Alert System</h3>
+                            <p>Developed a healthcare monitoring system using load cell sensors and Arduino microcontroller technology to continuously monitor IV fluid depletion rates, triggering real-time remote alerts for clinical safety.</p>
+                            <div class="project-tags">
+                                <span class="tag-tech">Arduino</span>
+                                <span class="tag-tech">Load Cell Sensors</span>
+                                <span class="tag-tech">Biomedical Electronics</span>
+                                <span class="tag-tech">Embedded Systems</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/anisha2007n" target="_blank" class="project-link"><i class="fab fa-github"></i> Repository</a>
+                                <span class="project-arrow"><i class="fas fa-chevron-right"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card animate-on-scroll fade-in" data-category="software" style="animation-delay: 0.1s;">
+                        <div class="project-img-wrapper">
+                            <div class="project-badge">Mobile App Design</div>
+                            <svg class="project-svg" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#111827"/>
+                                <rect x="160" y="30" width="80" height="140" rx="10" fill="none" stroke="#38bdf8" stroke-width="2"/>
+                                <path d="M160,50 L240,50 M160,150 L240,150" stroke="#38bdf8" stroke-width="1"/>
+                                <circle cx="200" cy="100" r="20" fill="none" stroke="#ffffff" stroke-width="2"/>
+                                <path d="M195,100 Q200,90 205,100 T215,100" fill="none" stroke="#38bdf8" stroke-width="2"/>
+                                <text x="200" y="185" fill="#9ca3af" font-size="14" font-family="sans-serif" text-anchor="middle">Biofeedback App</text>
+                            </svg>
+                        </div>
+                        <div class="project-body">
+                            <h3>Healthcare Biofeedback Application</h3>
+                            <p>Conceptualized a digital health mobile application targeted at assisting users with digestive disorder management, leveraging biofeedback reporting and historical health analytics dashboards.</p>
+                            <div class="project-tags">
+                                <span class="tag-tech">Healthcare Tech</span>
+                                <span class="tag-tech">Biofeedback Systems</span>
+                                <span class="tag-tech">Data Analytics</span>
+                                <span class="tag-tech">UI/UX Design</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/anisha2007n" target="_blank" class="project-link"><i class="fab fa-github"></i> Repository</a>
+                                <span class="project-arrow"><i class="fas fa-chevron-right"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card animate-on-scroll fade-in" data-category="hardware" style="animation-delay: 0.2s;">
+                        <div class="project-img-wrapper">
+                            <div class="project-badge">Sensors & Circuits</div>
+                            <svg class="project-svg" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#111827"/>
+                                <line x1="80" y1="100" x2="150" y2="100" stroke="#9ca3af" stroke-width="2"/>
+                                <rect x="150" y="80" width="100" height="40" rx="4" fill="none" stroke="#06b6d4" stroke-width="2"/>
+                                <line x1="250" y1="100" x2="320" y2="100" stroke="#9ca3af" stroke-width="2"/>
+                                <text x="200" y="105" fill="#ffffff" font-size="12" font-family="sans-serif" text-anchor="middle">SENSOR</text>
+                                <path d="M100,100 L120,80 L140,120 L160,100" fill="none" stroke="#06b6d4" stroke-width="2"/>
+                                <text x="200" y="170" fill="#9ca3af" font-size="14" font-family="sans-serif" text-anchor="middle">Sensor Signal Conditioning</text>
+                            </svg>
+                        </div>
+                        <div class="project-body">
+                            <h3>Biomedical Sensor Applications</h3>
+                            <p>Rigorous academic exploration and implementation of clinical sensors: calibrating thermocouples, measuring mechanical stress via strain gauges, and analyzing piezoelectric transducer outputs.</p>
+                            <div class="project-tags">
+                                <span class="tag-tech">Biomedical Sensors</span>
+                                <span class="tag-tech">Instrumentation</span>
+                                <span class="tag-tech">Medical Electronics</span>
+                                <span class="tag-tech">Calibration</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/anisha2007n" target="_blank" class="project-link"><i class="fab fa-github"></i> Repository</a>
+                                <span class="project-arrow"><i class="fas fa-chevron-right"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements Section -->
+        <section id="certifications" class="certifications-section section-padding bg-slate-subtle">
+            <div class="container">
+                <div class="grid-2">
+                    
+                    <!-- Certifications Panel -->
+                    <div class="certs-container">
+                        <div class="section-title">
+                            <span class="subtitle">05 / Credentials</span>
+                            <h2>Certifications</h2>
+                            <div class="title-bar"></div>
+                        </div>
+                        
+                        <div class="certs-list animate-on-scroll slide-right">
+                            <!-- Cert 1 -->
+                            <div class="cert-item-card glass-card">
+                                <div class="cert-icon"><i class="fas fa-award"></i></div>
+                                <div class="cert-info">
+                                    <h4>National Science Day Participation</h4>
+                                    <p>Sona College of Technology</p>
+                                    <button class="btn btn-tiny btn-view-cert" data-cert="National Science Day Certification">View Credential</button>
+                                </div>
+                            </div>
+                            <!-- Cert 2 -->
+                            <div class="cert-item-card glass-card">
+                                <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+                                <div class="cert-info">
+                                    <h4>Python & AI-DS Programming Foundations</h4>
+                                    <p>Self-Learning & Online Platforms</p>
+                                    <button class="btn btn-tiny btn-view-cert" data-cert="Python & AI-DS Certification">View Credential</button>
+                                </div>
+                            </div>
+                            <!-- Cert 3 -->
+                            <div class="cert-item-card glass-card">
+                                <div class="cert-icon"><i class="fas fa-hospital"></i></div>
+                                <div class="cert-info">
+                                    <h4>Technical Healthcare Workshops</h4>
+                                    <p>Biomedical Innovation Programs</p>
+                                    <button class="btn btn-tiny btn-view-cert" data-cert="Healthcare Technology Program Certificate">View Credential</button>
+                                </div>
+                            </div>
+                            <!-- Placeholder Cert card -->
+                            <div class="cert-item-card glass-card cert-placeholder">
+                                <div class="cert-icon"><i class="fas fa-hourglass-half"></i></div>
+                                <div class="cert-info">
+                                    <h4>Machine Learning Specialty Certificate</h4>
+                                    <p>In-Progress | Expected Winter 2026</p>
+                                    <span class="badge-status">In Progress</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Achievements Panel -->
+                    <div class="achieve-container">
+                        <div class="section-title">
+                            <span class="subtitle">06 / Success</span>
+                            <h2>Achievements</h2>
+                            <div class="title-bar"></div>
+                        </div>
+                        
+                        <div class="achieve-grid animate-on-scroll slide-left">
+                            <div class="achieve-card glass-card">
+                                <div class="achieve-number">01</div>
+                                <div class="achieve-content">
+                                    <h4>Science Day Research Display</h4>
+                                    <p>Presented the load-cell-based infusion alert system to external evaluators.</p>
+                                </div>
+                            </div>
+                            <div class="achieve-card glass-card">
+                                <div class="achieve-number">02</div>
+                                <div class="achieve-content">
+                                    <h4>Article Writing Competition</h4>
+                                    <p>Ranked top-tier for technical writing on "AI and the future of ECG Diagnostics".</p>
+                                </div>
+                            </div>
+                            <div class="achieve-card glass-card">
+                                <div class="achieve-number">03</div>
+                                <div class="achieve-content">
+                                    <h4>Healthcare Innovation Activity</h4>
+                                    <p>Pioneered solution proposals for wearable biofeedback tracking systems.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Learning Journey Section -->
+        <section id="experience" class="journey-section section-padding">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle">07 / Progression</span>
+                    <h2>Learning Journey</h2>
+                    <div class="title-bar"></div>
+                </div>
+                
+                <div class="journey-timeline animate-on-scroll fade-in">
+                    
+                    <div class="journey-node">
+                        <div class="journey-point"></div>
+                        <div class="journey-box glass-card">
+                            <span class="journey-index">Stage 1</span>
+                            <h3>Foundation Programming</h3>
+                            <p>Learning Python programming syntax, standard libraries, and structural logic. Building console-based scripts.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-node">
+                        <div class="journey-point"></div>
+                        <div class="journey-box glass-card">
+                            <span class="journey-index">Stage 2</span>
+                            <h3>Hardware Integration</h3>
+                            <p>Interfacing Arduino microcontrollers with load cell sensors, thermal elements, and biomedical instrumentation amps.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-node">
+                        <div class="journey-point"></div>
+                        <div class="journey-box glass-card">
+                            <span class="journey-index">Stage 3</span>
+                            <h3>Data Science Exploration</h3>
+                            <p>Acquiring statistics fundamentals, cleaning physiological datasets, and exploring GitHub collaboration pipelines.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-node current">
+                        <div class="journey-point"></div>
+                        <div class="journey-box glass-card">
+                            <span class="journey-index">Current</span>
+                            <h3>AI & Healthcare Analytics</h3>
+                            <p>Developing AI-powered healthcare concepts, diagnostic models, and digital biofeedback algorithms.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-node future">
+                        <div class="journey-point"></div>
+                        <div class="journey-box glass-card">
+                            <span class="journey-index">Future</span>
+                            <h3>Healthcare AI Specialist</h3>
+                            <p>Building production-grade neural networks for clinical imaging diagnostics and ICU signal forecasting.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Interests & Future Goals Section -->
+        <section id="interests-goals" class="interests-section section-padding bg-slate-subtle">
+            <div class="container">
+                <div class="grid-2">
+                    
+                    <!-- Academic Interests -->
+                    <div>
+                        <div class="section-title">
+                            <span class="subtitle">08 / Focus</span>
+                            <h2>Academic Interests</h2>
+                            <div class="title-bar"></div>
+                        </div>
+                        <div class="interests-grid animate-on-scroll slide-right">
+                            <div class="interest-tag-card">Artificial Intelligence</div>
+                            <div class="interest-tag-card">Data Science</div>
+                            <div class="interest-tag-card">Machine Learning</div>
+                            <div class="interest-tag-card">Biomedical Instrumentation</div>
+                            <div class="interest-tag-card">Healthcare Analytics</div>
+                            <div class="interest-tag-card">Medical Devices</div>
+                            <div class="interest-tag-card">Biomedical Sensors</div>
+                            <div class="interest-tag-card">Digital Healthcare</div>
+                            <div class="interest-tag-card">Bioinformatics</div>
+                            <div class="interest-tag-card">Healthcare Innovation</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Future Goals -->
+                    <div>
+                        <div class="section-title">
+                            <span class="subtitle">09 / Vision</span>
+                            <h2>Future Aspirations</h2>
+                            <div class="title-bar"></div>
+                        </div>
+                        <div class="goals-list animate-on-scroll slide-left">
+                            <div class="goal-item">
+                                <div class="goal-icon"><i class="fas fa-user-md"></i></div>
+                                <div>
+                                    <h4>Become a Healthcare AI Engineer</h4>
+                                    <p>Design and deploy machine learning architectures in clinical decision support systems.</p>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-icon"><i class="fas fa-laptop-medical"></i></div>
+                                <div>
+                                    <h4>Build AI-powered Diagnostics</h4>
+                                    <p>Research computer vision models for automated radiology and ECG assessment.</p>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-icon"><i class="fas fa-globe-americas"></i></div>
+                                <div>
+                                    <h4>Advance Medical Device Interoperability</h4>
+                                    <p>Establish high-speed IoT medical telemetry pipelines for rural clinical deployments.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Integrations (GitHub & LinkedIn Widget) Section -->
+        <section id="github" class="integrations-section section-padding">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle">10 / Connections</span>
+                    <h2>GitHub & LinkedIn Sync</h2>
+                    <div class="title-bar"></div>
+                </div>
+                
+                <div class="grid-2">
+                    
+                    <!-- GitHub API Widget -->
+                    <div class="github-widget glass-card animate-on-scroll slide-right">
+                        <div class="widget-header">
+                            <div class="user-profile">
+                                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=100&q=80" alt="GitHub Profile Photo" class="github-avatar" id="gitAvatar">
+                                <div>
+                                    <h3>Anisha N</h3>
+                                    <p class="git-handle">@anisha2007n</p>
+                                </div>
+                            </div>
+                            <a href="https://github.com/anisha2007n" target="_blank" class="btn btn-tiny outline-cyan"><i class="fab fa-github"></i> Visit Profile</a>
+                        </div>
+                        
+                        <!-- GitHub stats simulator -->
+                        <div class="github-stats-grid">
+                            <div class="git-stat">
+                                <span class="git-stat-val" id="gitReposCount">3</span>
+                                <span class="git-stat-lbl">Repositories</span>
+                            </div>
+                            <div class="git-stat">
+                                <span class="git-stat-val">120+</span>
+                                <span class="git-stat-lbl">Contributions</span>
+                            </div>
+                            <div class="git-stat">
+                                <span class="git-stat-val">Python</span>
+                                <span class="git-stat-lbl">Top Language</span>
+                            </div>
+                        </div>
+
+                        <div class="repository-list-header">
+                            <h4>Featured Repositories</h4>
+                        </div>
+                        <!-- Dynamic Repos list populated by JS -->
+                        <div class="repository-showcase" id="repoContainer">
+                            <div class="repo-loading">Fetching repositories from GitHub API...</div>
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn Integration -->
+                    <div class="linkedin-widget glass-card animate-on-scroll slide-left">
+                        <div class="widget-header">
+                            <div class="user-profile">
+                                <div class="linkedin-logo-badge"><i class="fab fa-linkedin"></i></div>
+                                <div>
+                                    <h3>Anisha N</h3>
+                                    <p class="linkedin-sub">Biomedical Engineering | AI & Data Science</p>
+                                </div>
+                            </div>
+                            <a href="https://www.linkedin.com/in/anisha-n-1a579931a" target="_blank" class="btn btn-tiny btn-linkedin"><i class="fab fa-linkedin-in"></i> Connect</a>
+                        </div>
+                        
+                        <div class="linkedin-card-content">
+                            <div class="linkedin-field">
+                                <i class="fas fa-briefcase"></i>
+                                <div>
+                                    <h5>Professional Branding</h5>
+                                    <p>Actively sharing healthcare innovations, sensor application reports, and AI models targeting modern clinical diagnostics.</p>
+                                </div>
+                            </div>
+                            <div class="linkedin-field">
+                                <i class="fas fa-users"></i>
+                                <div>
+                                    <h5>Academic Growth & Networking</h5>
+                                    <p>Connecting with medical device developers, hospital clinicians, and data scientists globally to build internship opportunities.</p>
+                                </div>
+                            </div>
+                            <div class="linkedin-field">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <h5>Sona College Academic Track</h5>
+                                    <p>Documenting workshops, coding hackathons, and engineering seminars directly onto LinkedIn.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="linkedin-footer">
+                            <div class="linkedin-badge-preview">
+                                <span class="badge-text">Connect for internship & project collaborations!</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding bg-slate-subtle">
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="subtitle">11 / Dialogue</span>
+                    <h2>Get In Touch</h2>
+                    <div class="title-bar"></div>
+                </div>
+                
+                <div class="contact-container glass-card animate-on-scroll fade-in">
+                    <div class="grid-2 no-gap">
+                        
+                        <!-- Contact Info -->
+                        <div class="contact-details">
+                            <h3>Contact Information</h3>
+                            <p class="details-desc">Feel free to reach out for research, project collaborations, internships, or professional inquiries.</p>
+                            
+                            <div class="details-list">
+                                <div class="detail-item">
+                                    <div class="item-icon"><i class="fas fa-envelope"></i></div>
+                                    <div>
+                                        <span>Send an Email</span>
+                                        <p>anisha.n@student.sonacollege.edu</p>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                    <div>
+                                        <span>Current Location</span>
+                                        <p>Tamil Nadu, India</p>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="item-icon"><i class="fas fa-building"></i></div>
+                                    <div>
+                                        <span>Institution</span>
+                                        <p>Sona College of Technology, Salem</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-socials">
+                                <a href="https://www.linkedin.com/in/anisha-n-1a579931a" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://github.com/anisha2007n" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Form -->
+                        <div class="contact-form-wrapper">
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-group">
+                                    <label for="formName">Full Name</label>
+                                    <input type="text" id="formName" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="formEmail">Email Address</label>
+                                    <input type="email" id="formEmail" name="email" required placeholder="john@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="formSubject">Subject</label>
+                                    <input type="text" id="formSubject" name="subject" required placeholder="Internship / Collaboration Inquiry">
+                                </div>
+                                <div class="form-group">
+                                    <label for="formMessage">Message</label>
+                                    <textarea id="formMessage" name="message" rows="4" required placeholder="Write your message details here..."></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">
+                                    <span class="btn-text">Send Message</span>
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                                
+                                <div class="form-response-msg" id="formResponseMsg"></div>
+                            </form>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <span class="logo-accent">&lt;</span>ANISHA<span class="logo-accent">.N /&gt;</span>
+            </div>
+            
+            <!-- Visitor Rating Metric -->
+            <div class="visitor-score-card glass-card">
+                <span>Rate Portfolio Design:</span>
+                <div class="rating-stars" id="ratingStars">
+                    <i class="far fa-star star" data-star="1"></i>
+                    <i class="far fa-star star" data-star="2"></i>
+                    <i class="far fa-star star" data-star="3"></i>
+                    <i class="far fa-star star" data-star="4"></i>
+                    <i class="far fa-star star" data-star="5"></i>
+                </div>
+                <div class="rating-feedback" id="ratingFeedback">Thanks for your feedback!</div>
+            </div>
+            
+            <p class="copyright">&copy; 2026 Anisha N. All rights reserved. Built with premium medical engineering themes.</p>
+        </div>
+    </footer>
+
+    <!-- ATS-friendly Resume Modal / Print Template -->
+    <div class="resume-modal-overlay" id="resumeModal">
+        <div class="resume-modal-content glass-card">
+            <div class="resume-modal-header">
+                <h3>ATS-Friendly Resume Preview</h3>
+                <div class="modal-controls">
+                    <button class="btn btn-tiny outline-cyan" id="btnPrintResume"><i class="fas fa-print"></i> Print / Save PDF</button>
+                    <button class="btn-close" id="btnCloseResume"><i class="fas fa-times"></i></button>
+                </div>
+            </div>
+            <div class="resume-paper" id="resumePaper">
+                <!-- PRINT LAYOUT (Designed specifically for ATS parsers) -->
+                <div class="ats-resume-layout">
+                    <div class="ats-header">
+                        <h1>ANISHA N</h1>
+                        <p class="ats-contact">
+                            Phone: (+91) 9876543210 | Email: anisha.n@student.sonacollege.edu <br>
+                            LinkedIn: linkedin.com/in/anisha-n-1a579931a | GitHub: github.com/anisha2007n <br>
+                            Salem, Tamil Nadu, India
+                        </p>
+                    </div>
+                    
+                    <div class="ats-section">
+                        <h2>PROFESSIONAL SUMMARY</h2>
+                        <p>Biomedical Engineering undergraduate student at Sona College of Technology with a strong academic foundation (CGPA: 8.25) and specialized interest in Healthcare Technology, AI, Data Science, and Biomedical Sensors. Proven capability in hardware interfacing (Arduino) and software scripting (Python, C) aimed at solving clinical monitoring problems. Dedicated to developing intelligent, clinical-grade medical instruments.</p>
+                    </div>
+
+                    <div class="ats-section">
+                        <h2>EDUCATION</h2>
+                        <div class="ats-edu-item">
+                            <span class="date-right">Expected May 2028</span>
+                            <h3>Sona College of Technology</h3>
+                            <p>Bachelor of Engineering (B.E.), Biomedical Engineering | <strong>Current CGPA: 8.25</strong></p>
+                            <p class="coursework">Relevant Coursework: Biomedical Instrumentation, Medical Sensors, Programming in Python & C, Data Structures, Statistics, Healthcare Technology.</p>
+                        </div>
+                    </div>
+
+                    <div class="ats-section">
+                        <h2>TECHNICAL SKILLS</h2>
+                        <ul class="ats-skills-list">
+                            <li><strong>Biomedical Engineering:</strong> Medical Sensors, Patient Monitoring Systems, Biofeedback Systems, Signal Processing, Biomedical Instrumentation</li>
+                            <li><strong>AI & Data Science:</strong> Data Analysis, Machine Learning Fundamentals, Healthcare Analytics, Statistical Modeling</li>
+                            <li><strong>Programming Languages:</strong> Python, C, Data Structures</li>
+                            <li><strong>Tools & Platforms:</strong> Git, GitHub, VS Code, Arduino IDE</li>
+                            <li><strong>Professional Skills:</strong> Critical Thinking, Project Leadership, Team Collaboration, Problem Solving</li>
+                        </ul>
+                    </div>
+
+                    <div class="ats-section">
+                        <h2>ACADEMIC PROJECTS</h2>
+                        
+                        <div class="ats-project-item">
+                            <span class="date-right">2025 - 2026</span>
+                            <h3>Smart IV Drip Monitoring and Alert System</h3>
+                            <p><strong>Technologies:</strong> Arduino, Load Cell Sensors, Embedded Electronics, Telemetry Alerting</p>
+                            <p>Designed a mechanical load-sensor system to weigh intravenous saline containers dynamically. Built firmware to trigger high-priority alerts to attending clinicians when infusion fluid levels dropped below the threshold of 10% safety volume.</p>
+                        </div>
+
+                        <div class="ats-project-item">
+                            <span class="date-right">2025</span>
+                            <h3>Healthcare Biofeedback Application Model</h3>
+                            <p><strong>Technologies:</strong> Data Analytics, Biofeedback Systems, UI Concept Design</p>
+                            <p>Conceptualized a digital application detailing gastrointestinal tracking parameters. Outlined data schemas for tracking digestion markers, enabling users to log metrics and receive analytic digests on symptom trends.</p>
+                        </div>
+
+                        <div class="ats-project-item">
+                            <span class="date-right">2024</span>
+                            <h3>Biomedical Sensors Implementation & Calibration</h3>
+                            <p><strong>Technologies:</strong> Thermocouples, Strain Gauges, Piezoelectric Transducers</p>
+                            <p>Conducted experiments on signal calibration, operational amplification, noise filtering, and signal digitization for thermocouples and strain gauges under varied physiological simulators.</p>
+                        </div>
+                    </div>
+
+                    <div class="ats-section">
+                        <h2>CERTIFICATIONS & INVOLVEMENTS</h2>
+                        <ul class="ats-list">
+                            <li>Participated in <strong>National Science Day</strong> exhibition displaying IoT healthcare designs (Sona College).</li>
+                            <li>Completed intensive courses in <strong>Python Programming & Data Analytics Foundations</strong>.</li>
+                            <li>Attended specialized technical workshops on <strong>Biomedical Sensors and Clinical Device Safety</strong>.</li>
+                            <li>Participated in Article Writing competition and multiple student development programs in AI-Healthcare.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
